@@ -7,3 +7,6 @@
 
 ## NodMCU
 * [circuit](https://raw.githubusercontent.com/nodemcu/nodemcu-devkit/master/Documents/NODEMCU_DEVKIT_SCH.png)
+
+## PlantUM
+* [Class Diagrams](https://plantuml.com/en/class-diagram)
